@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    app:startDestination="@id/navigation_chats"
+    android:id="@+id/mobile_navigation">
+
+    <fragment android:id="@+id/navigation_calls"
+        android:name="com.yonah.modernbottomnavigation.ui.CallsFragment"
+        android:label="Calls"
+        tools:layout="@layout/fragment_calls"/>
+
+    <fragment android:id="@+id/navigation_chats"
+        android:name="com.yonah.modernbottomnavigation.ui.ChatsFragment"
+        android:label="Chats"
+        tools:layout="@layout/fragment_chats"/>
+
+    <fragment android:id="@+id/navigation_communities"
+        android:name="com.yonah.modernbottomnavigation.ui.CommunitiesFragment"
+        android:label="Communities"
+        tools:layout="@layout/fragment_communities"/>
+
+    <fragment android:id="@+id/navigation_updates"
+        android:name="com.yonah.modernbottomnavigation.ui.UpdatesFragment"
+        android:label="Updates"
+        tools:layout="@layout/fragement_updates"/>
+
+</navigation>
